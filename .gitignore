@@ -1,0 +1,50 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.agents/
+
+# Logs e testes
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dados pessoais e locais
+data/profile.json
+data/profile_curriculo.json
+data/Curriculo.pdf
+data/curriculo_teste.txt
+data/historico_vagas.json
+data/resultados.json
+
+# Arquivos de backup
+*.bak
+/JobAgent-DIO-backup-integral-*.zip
+
+# Arquivos auxiliares da persistência JSON
+/data/*.json.lock
+/data/*.json.*.tmp
+
+data/vagas_manuais.json
+
+/data/sources_runtime.json
+
+/CT-*-backup-*.zip
+*.pem
+*.key
+*.pfx
+*.p12
+*.lock
+*.tmp
+/docs/evidencias_ct036/**/lote.json
+.streamlit/secrets.toml

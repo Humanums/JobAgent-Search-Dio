@@ -1,0 +1,36 @@
+{
+    "cargo_alvo": [
+        "QA Engineer",
+        "QA Automation Engineer",
+        "Analista de Testes",
+        "QA Analyst"
+    ],
+    "modelo_trabalho": "Remoto",
+    "pais": "Brasil",
+    "tecnologias": [
+        "Cypress",
+        "Playwright",
+        "Selenium",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "SQL",
+        "Postman",
+        "API Testing",
+        "Git",
+        "GitHub",
+        "Azure DevOps",
+        "CI/CD",
+        "JMeter",
+        "Appium"
+    ],
+    "experiencia_qa_anos": 5,
+    "nivel": [
+        "Pleno",
+        "Senior"
+    ],
+    "idiomas": {
+        "Portugues": "Nativo",
+        "Ingles": "Intermediario"
+    }
+}

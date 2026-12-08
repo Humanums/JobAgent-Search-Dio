@@ -1,0 +1,198 @@
+[
+  {
+    "fonte": "Himalayas",
+    "url_original": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api",
+    "url_candidatura_coletada": null,
+    "http": {
+      "etapas": [
+        {
+          "url": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api",
+          "status": 403,
+          "cabecalhos": {
+            "Server": "cloudflare",
+            "CF-Mitigated": "challenge"
+          }
+        }
+      ],
+      "pagina": {
+        "titulo": "Just a moment...",
+        "links_rotulados_candidatura": [],
+        "chrome_erro": null,
+        "desafio_cloudflare": true
+      }
+    },
+    "chrome_headless": {
+      "codigo_processo": 0,
+      "titulo": "Um momento…",
+      "links_rotulados_candidatura": [],
+      "chrome_erro": null,
+      "desafio_cloudflare": true
+    }
+  },
+  {
+    "fonte": "Himalayas",
+    "url_original": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api",
+    "url_candidatura_coletada": null,
+    "http": {
+      "etapas": [
+        {
+          "url": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api",
+          "status": 403,
+          "cabecalhos": {
+            "Server": "cloudflare",
+            "CF-Mitigated": "challenge"
+          }
+        }
+      ],
+      "pagina": {
+        "titulo": "Just a moment...",
+        "links_rotulados_candidatura": [],
+        "chrome_erro": null,
+        "desafio_cloudflare": true
+      }
+    },
+    "chrome_headless": {
+      "codigo_processo": 0,
+      "titulo": "Um momento…",
+      "links_rotulados_candidatura": [],
+      "chrome_erro": null,
+      "desafio_cloudflare": true
+    }
+  },
+  {
+    "fonte": "Remote OK",
+    "url_original": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+    "url_candidatura_coletada": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+    "http": {
+      "etapas": [
+        {
+          "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+          "status": 302,
+          "cabecalhos": {
+            "Server": "cloudflare",
+            "Location": "/"
+          }
+        },
+        {
+          "url": "https://remoteOK.com/",
+          "status": 302,
+          "cabecalhos": {
+            "Server": "cloudflare",
+            "Location": "/"
+          }
+        }
+      ],
+      "ciclo": "https://remoteOK.com/"
+    },
+    "chrome_headless": {
+      "codigo_processo": 0,
+      "titulo": "Remote Quality Assurance Engineer (Enterprise Solutions) at CFRA Research",
+      "links_rotulados_candidatura": [
+        "/l/1138679"
+      ],
+      "chrome_erro": null,
+      "desafio_cloudflare": false
+    },
+    "verificacao_destino_candidatura": {
+      "etapas": [
+        {
+          "url": "https://remoteok.com/l/1138679",
+          "status": 302,
+          "cabecalhos": {
+            "Location": "/",
+            "Server": "cloudflare"
+          }
+        },
+        {
+          "url": "https://remoteok.com/",
+          "status": 302,
+          "cabecalhos": {
+            "Location": "/",
+            "Server": "cloudflare"
+          }
+        }
+      ],
+      "ciclo": "https://remoteok.com/"
+    },
+    "candidatura_chrome_headless": {
+      "url": "https://remoteok.com/l/1138679",
+      "codigo_processo": 0,
+      "titulo": "Remote Quality Assurance Engineer (Enterprise Solutions) at CFRA Research",
+      "desafio_cloudflare": false,
+      "erro_chrome": null,
+      "indicador_mudanca_pagina": "https://remoteok.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679"
+    }
+  },
+  {
+    "fonte": "Working Nomads",
+    "url_original": "https://www.workingnomads.com/job/go/2007928/",
+    "url_candidatura_coletada": null,
+    "http": {
+      "etapas": [
+        {
+          "url": "https://www.workingnomads.com/job/go/2007928/",
+          "status": 302,
+          "cabecalhos": {
+            "Server": "nginx",
+            "Location": "https://career.proxify.io/apply?utm_source=workingnomads&utm_medium=job_posting&utm_campaign=senior_qa_automation"
+          }
+        }
+      ],
+      "destino_externo": "https://career.proxify.io/apply?utm_source=workingnomads&utm_medium=job_posting&utm_campaign=senior_qa_automation"
+    },
+    "chrome_headless": {
+      "codigo_processo": 0,
+      "titulo": "Um momento…",
+      "links_rotulados_candidatura": [],
+      "chrome_erro": null,
+      "desafio_cloudflare": true
+    },
+    "verificacao_destino_candidatura": {
+      "etapas": [
+        {
+          "url": "https://career.proxify.io/apply?utm_source=workingnomads&utm_medium=job_posting&utm_campaign=senior_qa_automation",
+          "status": 301,
+          "cabecalhos": {
+            "Location": "https://talent.proxify.io/apply?utm_source=workingnomads&utm_medium=job_posting&utm_campaign=senior_qa_automation",
+            "Server": "cloudflare"
+          }
+        },
+        {
+          "url": "https://talent.proxify.io/apply?utm_source=workingnomads&utm_medium=job_posting&utm_campaign=senior_qa_automation",
+          "status": 200,
+          "cabecalhos": {
+            "Server": "cloudflare"
+          },
+          "titulo": "Proxify"
+        }
+      ]
+    }
+  },
+  {
+    "fonte": "FIESC",
+    "url_original": "https://fiesc.pandape.infojobs.com.br/Detail/4006566",
+    "url_candidatura_coletada": null,
+    "http": {
+      "etapas": [
+        {
+          "url": "https://fiesc.pandape.infojobs.com.br/Detail/4006566",
+          "status": 200,
+          "cabecalhos": {}
+        }
+      ],
+      "pagina": {
+        "titulo": "Bolsista de Iniciação Científica e Desenvolvimento Tecnológico e Industrial - UFSC",
+        "links_rotulados_candidatura": [],
+        "chrome_erro": null,
+        "desafio_cloudflare": false
+      }
+    },
+    "chrome_headless": {
+      "codigo_processo": 0,
+      "titulo": "Bolsista de Iniciação Científica e Desenvolvimento Tecnológico e Industrial - UFSC",
+      "links_rotulados_candidatura": [],
+      "chrome_erro": null,
+      "desafio_cloudflare": false
+    }
+  }
+]

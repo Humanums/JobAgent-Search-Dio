@@ -1,0 +1,113 @@
+JobAgent iniciado com sucesso!
+Cargo alvo: ['QA Automation Engineer', 'QA Engineer', 'Software Tester', 'QA Analyst', 'Senior QA Engineer', 'Analista de Testes', 'Analista de Qualidade de Software']
+Modelo de trabalho: Remoto
+Tecnologias: ['Cypress', 'Playwright', 'Selenium', 'JavaScript', 'TypeScript', 'Python', 'SQL', 'API Testing', 'Postman']
+Remotive: OK | recebidas 14 | válidas 0 | descartadas 14 | únicas 0 | compatíveis (>= 60%) 0
+  Sem termos de QA no conector: 14
+Himalayas: OK | recebidas 20 | válidas 19 | descartadas 1 | únicas 19 | compatíveis (>= 60%) 4
+  Sem termos de QA no conector: 1
+  Fora do escopo (Cargo fora do perfil): 14
+Remote OK: OK | recebidas 100 | válidas 99 | descartadas 1 | únicas 99 | compatíveis (>= 60%) 0
+  Título ausente: 1
+  Fora do escopo (Cargo fora do perfil): 98
+  Fora do escopo (Residência elegível não confirmada pela fonte): 1
+Working Nomads: OK | recebidas 37 | válidas 37 | descartadas 0 | únicas 37 | compatíveis (>= 60%) 0
+  Fora do escopo (Cargo fora do perfil): 36
+  Fora do escopo (Residência elegível não confirmada pela fonte): 1
+We Work Remotely: OK | recebidas 100 | válidas 100 | descartadas 0 | únicas 100 | compatíveis (>= 60%) 0
+  Fora do escopo (Cargo fora do perfil): 100
+Arbeitnow: AGUARDANDO AUTORIZAÇÃO | recebidas 0 | válidas 0 | descartadas 0 | únicas 0 | compatíveis (>= 60%) 0
+FIESC: OK | recebidas 20 | válidas 20 | descartadas 0 | únicas 20 | compatíveis (>= 60%) 0
+  Fora do escopo (Cargo fora do perfil): 20
+Reed: AGUARDANDO CREDENCIAIS | recebidas 0 | válidas 0 | descartadas 0 | únicas 0 | compatíveis (>= 60%) 0
+Gupy: AGUARDANDO MURAL | recebidas 0 | válidas 0 | descartadas 0 | únicas 0 | compatíveis (>= 60%) 0
+Falha na fonte Arbeitnow: Registre a autorização comercial da fonte.
+Falha na fonte Reed: REED_API_KEY
+Falha na fonte Gupy: Configure um mural empresarial ativo.
+
+--- Análise da vaga ---
+Cargo: QA Automation Engineer
+Empresa: Pavago
+Classificação: CRIAR
+Origem: Himalayas | https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api
+Tecnologias exigidas pela vaga: ['Cypress', 'Playwright', 'TypeScript', 'CI/CD']
+Tecnologias que você possui: ['Cypress', 'Playwright', 'TypeScript']
+Tecnologias ausentes no perfil: ['CI/CD']
+Experiência exigida identificada: 0
+Compatibilidade técnica: 75%
+Compatibilidade com cargo: 100%
+Compatibilidade com modelo de trabalho: 100%
+Compatibilidade geral: 88%
+Compatibilidade com experiência: 100%
+
+--- Análise da vaga ---
+Cargo: Analista de Testes / Q.A (Java / Typescript)
+Empresa: DESENVOLVE TECNOLOGIA, TREINAMENTO E GESTAO POR RESULTADO PA
+Classificação: CRIAR
+Origem: Himalayas | https://himalayas.app/companies/desenvolve-tecnologia-treinamento-e-gestao-por-resultado-pa/jobs/analista-de-testes-q-a-java-typescript?utm_source=api
+Tecnologias exigidas pela vaga: ['Selenium', 'TypeScript', 'Java', 'Postman', 'Git', 'JMeter']
+Tecnologias que você possui: ['Selenium', 'TypeScript', 'Postman']
+Tecnologias ausentes no perfil: ['Java', 'Git', 'JMeter']
+Experiência exigida identificada: 0
+Compatibilidade técnica: 50%
+Compatibilidade com cargo: 100%
+Compatibilidade com modelo de trabalho: 100%
+Compatibilidade geral: 75%
+Compatibilidade com experiência: 100%
+
+--- Análise da vaga ---
+Cargo: Senior QA Automation Engineer (Playwright)
+Empresa: Vigil
+Classificação: CRIAR
+Origem: Himalayas | https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api
+Tecnologias exigidas pela vaga: ['Playwright', 'JavaScript', 'TypeScript', 'Postman', 'REST Assured', 'API Testing', 'Git', 'GitHub', 'Azure DevOps', 'Jenkins', 'CI/CD', 'AWS', 'Azure', 'JMeter']
+Tecnologias que você possui: ['Playwright', 'JavaScript', 'TypeScript', 'Postman', 'API Testing']
+Tecnologias ausentes no perfil: ['REST Assured', 'Git', 'GitHub', 'Azure DevOps', 'Jenkins', 'CI/CD', 'AWS', 'Azure', 'JMeter']
+Experiência exigida identificada: 0
+Compatibilidade técnica: 36%
+Compatibilidade com cargo: 100%
+Compatibilidade com modelo de trabalho: 100%
+Compatibilidade geral: 68%
+Compatibilidade com experiência: 100%
+
+--- Análise da vaga ---
+Cargo: Analista de Testes Sênior
+Empresa: BELTIS TECNOLOGIA
+Classificação: CRIAR
+Origem: Himalayas | https://himalayas.app/companies/beltis-tecnologia/jobs/analista-de-testes-senior?utm_source=api
+Tecnologias exigidas pela vaga: ['C#', '.NET', 'SQL']
+Tecnologias que você possui: ['SQL']
+Tecnologias ausentes no perfil: ['C#', '.NET']
+Experiência exigida identificada: 0
+Compatibilidade técnica: 33%
+Compatibilidade com cargo: 100%
+Compatibilidade com modelo de trabalho: 100%
+Compatibilidade geral: 67%
+Compatibilidade com experiência: 100%
+
+--- Análise da vaga ---
+Cargo: SENIOR QA AUTOMATION ENGINEER | MOBILE
+Empresa: FUSION CONSULTORIA
+Classificação: CRIAR
+Origem: Himalayas | https://himalayas.app/companies/fusion-consultoria/jobs/senior-qa-automation-engineer-mobile?utm_source=api
+Tecnologias exigidas pela vaga: ['Playwright', 'JavaScript', 'TypeScript', 'Postman', 'API Testing', 'Git', 'GitHub', 'CI/CD', 'AWS', 'Appium']
+Tecnologias que você possui: ['Playwright', 'JavaScript', 'TypeScript', 'Postman', 'API Testing']
+Tecnologias ausentes no perfil: ['Git', 'GitHub', 'CI/CD', 'AWS', 'Appium']
+Experiência exigida identificada: 5
+Compatibilidade técnica: 50%
+Compatibilidade com cargo: 100%
+Compatibilidade com modelo de trabalho: 100%
+Compatibilidade geral: 55%
+Compatibilidade com experiência: 0%
+
+=== RANKING DE VAGAS ===
+[NOVA] 88% - QA Automation Engineer - Pavago
+Link: https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api
+[NOVA] 75% - Analista de Testes / Q.A (Java / Typescript) - DESENVOLVE TECNOLOGIA, TREINAMENTO E GESTAO POR RESULTADO PA
+Link: https://himalayas.app/companies/desenvolve-tecnologia-treinamento-e-gestao-por-resultado-pa/jobs/analista-de-testes-q-a-java-typescript?utm_source=api
+[NOVA] 68% - Senior QA Automation Engineer (Playwright) - Vigil
+Link: https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api
+[NOVA] 67% - Analista de Testes Sênior - BELTIS TECNOLOGIA
+Link: https://himalayas.app/companies/beltis-tecnologia/jobs/analista-de-testes-senior?utm_source=api
+
+Resultados salvos em: C:\Projetos\JobAgent-DIO\docs\evidencias_ct036\tmpb1gimpuw\resultados.json

@@ -1,0 +1,2070 @@
+{
+  "Remotive": {
+    "endpoint": "https://remotive.com/api/remote-jobs",
+    "metricas": {
+      "recebidas": 15,
+      "validas": 0,
+      "unicas": 0,
+      "last_query": "2026-12-08T20:26:59.653104+00:00",
+      "last_result": "OK",
+      "error_message": null,
+      "connection_error": false,
+      "consultada": true,
+      "descartadas": 15,
+      "motivos_descarte": {
+        "Sem termos de QA no conector": 15
+      },
+      "compativeis": 0
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [],
+    "compatibilidade_no_recorte": []
+  },
+  "Himalayas": {
+    "endpoint": "https://himalayas.app/jobs/api/search?q=qa+engineer&country=BR&sort=recent",
+    "metricas": {
+      "recebidas": 20,
+      "validas": 19,
+      "unicas": 19,
+      "last_query": "2026-12-08T20:26:59.659614+00:00",
+      "last_result": "OK",
+      "error_message": null,
+      "connection_error": false,
+      "consultada": true,
+      "descartadas": 1,
+      "motivos_descarte": {
+        "Sem termos de QA no conector": 1
+      },
+      "compativeis": 5,
+      "fora_do_escopo": {
+        "Cargo fora do perfil": 13
+      }
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [
+      {
+        "fonte": "Himalayas",
+        "cargo": "QA Automation Tester",
+        "url_original": "https://himalayas.app/companies/webcreek/jobs/qa-automation-tester?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Senior QA Automation Engineer (Playwright)",
+        "url_original": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "ANALISTA DE TESTE PL",
+        "url_original": "https://himalayas.app/companies/seja-globalweb/jobs/analista-de-teste-pl?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Analista de QA Sênior | Automação e IA",
+        "url_original": "https://himalayas.app/companies/aevium/jobs/analista-de-qa-senior-automacao-e-ia?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Always Hiring at REW Technology",
+        "url_original": "https://himalayas.app/companies/rew-technology/jobs/always-hiring-at-rew-technology?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "PESSOA ENGENHEIRA DE TESTES AUTOMATIZADOS - (REMOTO)",
+        "url_original": "https://himalayas.app/companies/pitang/jobs/pessoa-engenheira-de-testes-automatizados-remoto?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Analista de QA Pleno- Home Office",
+        "url_original": "https://himalayas.app/companies/atlas-technologies/jobs/analista-de-qa-pleno-home-office?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "SENIOR QA AUTOMATION ENGINEER | MOBILE",
+        "url_original": "https://himalayas.app/companies/fusion-consultoria/jobs/senior-qa-automation-engineer-mobile?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Analista de Testes Sênior",
+        "url_original": "https://himalayas.app/companies/beltis-tecnologia/jobs/analista-de-testes-senior?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Analista de Teste",
+        "url_original": "https://himalayas.app/companies/dxc-technology/jobs/analista-de-teste?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "QA Automação Pleno - Segmento Financeiro",
+        "url_original": "https://himalayas.app/companies/db-crescer-com-proposito/jobs/qa-automacao-pleno-segmento-financeiro?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Automatização de Testes Sênior",
+        "url_original": "https://himalayas.app/companies/ntconsult/jobs/automatizacao-de-testes-senior?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Analista de Testes / Q.A (Java / Typescript)",
+        "url_original": "https://himalayas.app/companies/desenvolve-tecnologia-treinamento-e-gestao-por-resultado-pa/jobs/analista-de-testes-q-a-java-typescript?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Desenvolvedor Squad Agile Testers (Pleno)",
+        "url_original": "https://himalayas.app/companies/epiuse-com/jobs/desenvolvedor-squad-agile-testers-pleno?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "Automatização de Testes Pleno (Vaga Afirmativa para Mulheres)",
+        "url_original": "https://himalayas.app/companies/ntconsult/jobs/automatizacao-de-testes-pleno-vaga-afirmativa-para-mulheres?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "QA Automation Engineer",
+        "url_original": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "215 - QA Automatizador Sênior (Ruby)",
+        "url_original": "https://himalayas.app/companies/develcode-informatica-ltda/jobs/215-qa-automatizador-senior-ruby?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "QA SAP Pleno/Sênior (Remoto)",
+        "url_original": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/qa-sap-pleno-senior-remoto?utm_source=api",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Himalayas",
+        "cargo": "QA Junior/Pleno/Senior",
+        "url_original": "https://himalayas.app/companies/cadmus-com/jobs/qa-junior-pleno-senior?utm_source=api",
+        "url_candidatura": null
+      }
+    ],
+    "compatibilidade_no_recorte": [
+      {
+        "cargo": "QA Automation Engineer",
+        "score": 87.5,
+        "url_original": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api"
+      },
+      {
+        "cargo": "Analista de Testes / Q.A (Java / Typescript)",
+        "score": 75.0,
+        "url_original": "https://himalayas.app/companies/desenvolve-tecnologia-treinamento-e-gestao-por-resultado-pa/jobs/analista-de-testes-q-a-java-typescript?utm_source=api"
+      },
+      {
+        "cargo": "Senior QA Automation Engineer (Playwright)",
+        "score": 67.86,
+        "url_original": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api"
+      },
+      {
+        "cargo": "QA Automation Tester",
+        "score": 67.5,
+        "url_original": "https://himalayas.app/companies/webcreek/jobs/qa-automation-tester?utm_source=api"
+      },
+      {
+        "cargo": "Analista de Testes Sênior",
+        "score": 66.67,
+        "url_original": "https://himalayas.app/companies/beltis-tecnologia/jobs/analista-de-testes-senior?utm_source=api"
+      },
+      {
+        "cargo": "SENIOR QA AUTOMATION ENGINEER | MOBILE",
+        "score": 55.0,
+        "url_original": "https://himalayas.app/companies/fusion-consultoria/jobs/senior-qa-automation-engineer-mobile?utm_source=api"
+      }
+    ]
+  },
+  "Remote OK": {
+    "endpoint": "https://remoteok.com/api",
+    "metricas": {
+      "recebidas": 101,
+      "validas": 100,
+      "unicas": 100,
+      "last_query": "2026-12-08T20:26:59.756722+00:00",
+      "last_result": "OK",
+      "error_message": null,
+      "connection_error": false,
+      "consultada": true,
+      "descartadas": 1,
+      "motivos_descarte": {
+        "Título ausente": 1
+      },
+      "compativeis": 0,
+      "fora_do_escopo": {
+        "Cargo fora do perfil": 99,
+        "Residência elegível não confirmada pela fonte": 1
+      }
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [
+      {
+        "fonte": "Remote OK",
+        "cargo": "APAC Sales & Partnerships Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Sales Development Representative",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Sales and Marketing Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Full Stack Java Engineer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Software and Analytics Solution Specialist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Solution Engineer, Healthcare & Life Science",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Customer Success Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Customer Success Manager, Strategic Accounts",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Ellucian Banner Managed Services - Project Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Implementation Specialist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "AI Incubation & Platform Specialist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Early Years Product Specialist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Client Executive",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Equity Research Analyst, Industrials & Materials",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Project Manager, Curriculum Adoption",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Junior Analytics Specialist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Junior Talent Recruiter",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Head of Product",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Product Designer - Integrations & Flow Studios",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Product Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Sr. Product Manager - AI Builder",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Mineral Economist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Consultant - Enterprise Consulting",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Sr Counsel",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Professional Services Technical Architect, EMEA",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Specialist, Customer Experience",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff Integration Engineer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Integration Engineer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Security Engineer AI and Cloud",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Software Engineer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Quality Assurance Engineer (Enterprise Solutions)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Sr. Product Designer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Data Scientist, Equity Research",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff DevOps Engineer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Account Director",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Implementation Engineer - Contract",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Associate Attorney",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Full-Cycle Marketing Recruiter (Agency | Remote)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Director - Product Management",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "VP of Business Development and Admissions",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Director, Credit Service Operations",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Specifications Writer - EV Construction (Anticipated Opening)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Manager / Senior Manager - Advisory Services - Government Pricing",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Solutions Architect, Onchain Compliance - EMEA",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff Accountant",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Country Manager, Brazil",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Regional Vice President, Spanish-Speaking Latin America",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior GTM Recruiter, APJ",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Mainframe Systems Programmer - IMS Physical",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Staff Technical Program Manager, Observability",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Staff Software Engineer, Developer Success",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Developer Relations",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Manager, Growth Marketing Strategy & Analytics",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "QA Lead, AI Quality Engineering",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Director, Strategy & Operations",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Technology Operations Specialist",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Product Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Technical Project Manager (Agile Delivery)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Forward Deployed Engineer (Brisbane)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "SaaS Onboarding Coordinator, North America",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "LATAM - Jr Solutions Developer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Amazon PPC & Brand Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Back-End Java Engineer (CX domain)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Site Reliability Engineer (AWS & GCP)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Managed Enterprise Account Executive - US (Remote)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Manager, Solution Engineering (Acquisition)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Head of Solutions Architecture - APJ",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Threat Intelligence Analyst, Asset Tracer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Talent Operations",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Commercial Counsel",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Principal Product Manager - ClickStack",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Account Executive - Brazil - Mid Market",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Account Executive, Expansion Brazil",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Threat Intelligence Analyst, All Source",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Account Executive, China",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Solutions Architect",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Regional Sales Director, Growth (Germany)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Strategic Account Executive, Financial Services - US West",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Head of Global Campaigns",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Recruiter, Revenue & Growth",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Collaborative Physician Mississippi",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Membership Content Producer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Senior Staff Engineer",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Technical Product Manager",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Product Designer - Remote",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Growth Marketing Director",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568"
+      },
+      {
+        "fonte": "Remote OK",
+        "cargo": "Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA)",
+        "url_original": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566",
+        "url_candidatura": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566"
+      }
+    ],
+    "compatibilidade_no_recorte": []
+  },
+  "Jobicy": {
+    "endpoint": "https://jobicy.com/api/jobs?count=50",
+    "metricas": {
+      "recebidas": 50,
+      "validas": 50,
+      "unicas": 50,
+      "last_query": "2026-12-08T20:27:00.367758+00:00",
+      "last_result": "OK",
+      "error_message": null,
+      "connection_error": false,
+      "consultada": true,
+      "descartadas": 0,
+      "motivos_descarte": {},
+      "compativeis": 0,
+      "fora_do_escopo": {
+        "Cargo fora do perfil": 48,
+        "Residência elegível não confirmada pela fonte": 2
+      }
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [
+      {
+        "fonte": "Jobicy",
+        "cargo": "Regional Sales Manager",
+        "url_original": "https://jobicy.com/jobs/168100-regional-sales-manager-5",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Director, NAM Channels Sales",
+        "url_original": "https://jobicy.com/jobs/168099-senior-director-nam-channels-sales",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Freight Agent | Remote | Entrepreneurial Opportunity!",
+        "url_original": "https://jobicy.com/jobs/168098-freight-agent-remote-entrepreneurial-opportunity",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Account Executive, Public Charging",
+        "url_original": "https://jobicy.com/jobs/168096-senior-account-executive-public-charging",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Product Manager",
+        "url_original": "https://jobicy.com/jobs/168094-product-manager-19",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Account Executive - Northern California",
+        "url_original": "https://jobicy.com/jobs/168093-senior-account-executive-northern-california",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Metro Field Engineer",
+        "url_original": "https://jobicy.com/jobs/168090-metro-field-engineer",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Client Service Manager",
+        "url_original": "https://jobicy.com/jobs/168089-client-service-manager",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "QA Analyst",
+        "url_original": "https://jobicy.com/jobs/168088-qa-analyst",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Freelance Question Reviewers (Anesthesia )",
+        "url_original": "https://jobicy.com/jobs/168085-freelance-question-reviewers-anesthesia",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "LPN / LVN - Remote Nurse (FT)",
+        "url_original": "https://jobicy.com/jobs/168084-lpn-lvn-remote-nurse-ft",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "GTM Enablement Program Manager",
+        "url_original": "https://jobicy.com/jobs/168083-gtm-enablement-program-manager",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Accountant, Corporate Accounting",
+        "url_original": "https://jobicy.com/jobs/168082-senior-accountant-corporate-accounting",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Business Manager, Valuations and Forecasting",
+        "url_original": "https://jobicy.com/jobs/168080-business-manager-valuations-and-forecasting",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Enterprise Business Development Manager",
+        "url_original": "https://jobicy.com/jobs/168079-enterprise-business-development-manager",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Medical Assistant (“Care Counselor”)",
+        "url_original": "https://jobicy.com/jobs/168078-medical-assistant-care-counselor",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Manager, Financial Reporting",
+        "url_original": "https://jobicy.com/jobs/168077-manager-financial-reporting-2",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Associate General Counsel, Corporate",
+        "url_original": "https://jobicy.com/jobs/168075-associate-general-counsel-corporate-2",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Client Revenue Manager",
+        "url_original": "https://jobicy.com/jobs/168074-client-revenue-manager-2",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Enterprise Account Executive",
+        "url_original": "https://jobicy.com/jobs/168073-enterprise-account-executive-50",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Sales Administrator",
+        "url_original": "https://jobicy.com/jobs/168072-sales-administrator",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "AI Engineer — FFG AI Fellowship (Part-Time, Founding Cohort)",
+        "url_original": "https://jobicy.com/jobs/168071-ai-engineer-ffg-ai-fellowship-part-time-founding-cohort",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Meta Ads Specialist (Part-Time to Full-Time)",
+        "url_original": "https://jobicy.com/jobs/168070-meta-ads-specialist-part-time-to-full-time",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "AI Native Website Developer & Designer",
+        "url_original": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "VP, Product",
+        "url_original": "https://jobicy.com/jobs/168068-vp-product-3",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior SEO & GEO Strategist (Subject Matter Expert)",
+        "url_original": "https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Salesforce Administrator (Service Cloud)",
+        "url_original": "https://jobicy.com/jobs/168066-senior-salesforce-administrator-service-cloud",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Product Designer",
+        "url_original": "https://jobicy.com/jobs/168065-product-designer-9",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Data Analyst",
+        "url_original": "https://jobicy.com/jobs/168064-senior-data-analyst-7",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "AI-Enabled Copywriter (In-House)",
+        "url_original": "https://jobicy.com/jobs/168063-ai-enabled-copywriter-in-house",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "People Systems Specialist (12 Month, FTC)",
+        "url_original": "https://jobicy.com/jobs/168062-people-systems-specialist-12-month-ftc",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Sales Director/ Customer Executive - South East Asia",
+        "url_original": "https://jobicy.com/jobs/168061-sales-director-customer-executive-south-east-asia",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Graphic Designer (In-House)",
+        "url_original": "https://jobicy.com/jobs/168060-graphic-designer-in-house",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Director, Data Engineering",
+        "url_original": "https://jobicy.com/jobs/168059-director-data-engineering",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Director, Solution Sales Engineering, Pacific region (New Zealand)",
+        "url_original": "https://jobicy.com/jobs/168058-director-solution-sales-engineering-pacific-region-new-zealand",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "QA Automation & DevOps Specialist",
+        "url_original": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Data Analyst",
+        "url_original": "https://jobicy.com/jobs/168056-data-analyst-5",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Director, Solution Sales Engineering, Asia region (Singapore)",
+        "url_original": "https://jobicy.com/jobs/168055-director-solution-sales-engineering-asia-region-singapore",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Head of Product - Growth *EU/UK remote*(m/f/d)",
+        "url_original": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Video Editor",
+        "url_original": "https://jobicy.com/jobs/168053-video-editor-4",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Customer Experience Manager (Renewals)",
+        "url_original": "https://jobicy.com/jobs/168052-customer-experience-manager-renewals",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Director, Solution Sales Engineering, Asia region (Philippines)",
+        "url_original": "https://jobicy.com/jobs/168051-director-solution-sales-engineering-asia-region-philippines",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Payment Program Manager – Card Issuing (m/f/d)",
+        "url_original": "https://jobicy.com/jobs/168050-payment-program-manager-card-issuing-m-f-d",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Community & Events Specialist",
+        "url_original": "https://jobicy.com/jobs/168049-community-events-specialist",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Enterprise KYB Manager",
+        "url_original": "https://jobicy.com/jobs/168048-enterprise-kyb-manager",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Customer Experience Manager (Education Adoption & Engagement)",
+        "url_original": "https://jobicy.com/jobs/168047-customer-experience-manager-education-adoption-engagement",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Director, Solution Sales Engineering, Asia region (Malaysia)",
+        "url_original": "https://jobicy.com/jobs/168046-director-solution-sales-engineering-asia-region-malaysia",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Staff Site Reliability Engineer, FinOps",
+        "url_original": "https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
+        "url_original": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Jobicy",
+        "cargo": "Senior Enterprise Account Executive II",
+        "url_original": "https://jobicy.com/jobs/168043-senior-enterprise-account-executive-ii",
+        "url_candidatura": null
+      }
+    ],
+    "compatibilidade_no_recorte": [],
+    "qa_com_restricao_geografica": [
+      {
+        "cargo": "QA Analyst",
+        "localizacao": "Canada",
+        "url_original": "https://jobicy.com/jobs/168088-qa-analyst"
+      },
+      {
+        "cargo": "QA Automation & DevOps Specialist",
+        "localizacao": "Philippines",
+        "url_original": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist"
+      }
+    ]
+  },
+  "Working Nomads": {
+    "endpoint": "https://www.workingnomads.com/api/exposed_jobs/",
+    "metricas": {
+      "recebidas": 38,
+      "validas": 38,
+      "unicas": 38,
+      "last_query": "2026-12-08T20:27:00.644071+00:00",
+      "last_result": "OK",
+      "error_message": null,
+      "connection_error": false,
+      "consultada": true,
+      "descartadas": 0,
+      "motivos_descarte": {},
+      "compativeis": 0,
+      "fora_do_escopo": {
+        "Cargo fora do perfil": 37,
+        "Residência elegível não confirmada pela fonte": 1
+      }
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Data Analyst (No Experience Required) - English and Italian",
+        "url_original": "https://www.workingnomads.com/job/go/2082294/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Blockchain Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2068767/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Personalized Internet Assessor - German",
+        "url_original": "https://www.workingnomads.com/job/go/2065530/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Personalized Internet Assessor - Spanish Speaker in US",
+        "url_original": "https://www.workingnomads.com/job/go/2065529/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Back-end Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2054343/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Business Development Representative (German Speaker)",
+        "url_original": "https://www.workingnomads.com/job/go/2053690/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Analytics Engineer / BI Developer (dbt, SQL & Power BI)",
+        "url_original": "https://www.workingnomads.com/job/go/2049641/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Looking For Online ESL Teachers - Remote- Joining Rewards of up to USD $100",
+        "url_original": "https://www.workingnomads.com/job/go/2043539/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Case Manager (Philippines)",
+        "url_original": "https://www.workingnomads.com/job/go/2043006/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Content Reviewer - United States",
+        "url_original": "https://www.workingnomads.com/job/go/2034803/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Quality Assurance Rater - Spanish speakers in Spain",
+        "url_original": "https://www.workingnomads.com/job/go/2033949/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Quality Assurance Rater - German speakers in Germany",
+        "url_original": "https://www.workingnomads.com/job/go/2033922/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Quality Assurance Rater - French speakers in France",
+        "url_original": "https://www.workingnomads.com/job/go/2033903/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Data Engineer",
+        "url_original": "https://www.workingnomads.com/job/go/2032572/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Video Creator (100% remote)",
+        "url_original": "https://www.workingnomads.com/job/go/2027058/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "QA Testers Wanted to Jump on an AI Assistant project",
+        "url_original": "https://www.workingnomads.com/job/go/2019516/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior React Full-stack Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2016531/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior UI & UX Designer",
+        "url_original": "https://www.workingnomads.com/job/go/2014034/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Remote Customer Service Representative - Independent Contractor",
+        "url_original": "https://www.workingnomads.com/job/go/2012619/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior .NET Full-stack Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2011124/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior SecOps Engineer",
+        "url_original": "https://www.workingnomads.com/job/go/2007977/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior AI Engineer (Backend-Focused)",
+        "url_original": "https://www.workingnomads.com/job/go/2007975/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Fullstack Developer (React.js / Node.js)",
+        "url_original": "https://www.workingnomads.com/job/go/2007974/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior DevOps Engineer (Azure)",
+        "url_original": "https://www.workingnomads.com/job/go/2007972/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior DevOps Engineer (GCP)",
+        "url_original": "https://www.workingnomads.com/job/go/2007970/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Data Engineer (Azure)",
+        "url_original": "https://www.workingnomads.com/job/go/2007968/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Data Engineer (Python)",
+        "url_original": "https://www.workingnomads.com/job/go/2007966/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior MS Power BI Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2007948/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Data Scientist (Python)",
+        "url_original": "https://www.workingnomads.com/job/go/2007934/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior ML Engineer (Python)",
+        "url_original": "https://www.workingnomads.com/job/go/2007932/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Microsoft Dynamics 365 Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2007930/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior QA Automation Engineer",
+        "url_original": "https://www.workingnomads.com/job/go/2007928/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Salesforce Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2007926/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior SAP S/4HANA Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2007924/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Senior Business Central Developer",
+        "url_original": "https://www.workingnomads.com/job/go/2007922/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Data Analyst (No Experience Required) - Japanese and English",
+        "url_original": "https://www.workingnomads.com/job/go/2007849/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "Data Analyst (No Experience Required)",
+        "url_original": "https://www.workingnomads.com/job/go/2007847/",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "Working Nomads",
+        "cargo": "New Business Manager",
+        "url_original": "https://www.workingnomads.com/job/go/2007538/",
+        "url_candidatura": null
+      }
+    ],
+    "compatibilidade_no_recorte": []
+  },
+  "We Work Remotely": {
+    "endpoint": "https://weworkremotely.com/remote-jobs.rss",
+    "metricas": {
+      "recebidas": 100,
+      "validas": 100,
+      "unicas": 100,
+      "last_query": "2026-12-08T20:27:00.806450+00:00",
+      "last_result": "OK",
+      "error_message": null,
+      "connection_error": false,
+      "consultada": true,
+      "descartadas": 0,
+      "motivos_descarte": {},
+      "compativeis": 0,
+      "fora_do_escopo": {
+        "Cargo fora do perfil": 100
+      }
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Sales Engineer - Seattle",
+        "url_original": "https://weworkremotely.com/remote-jobs/saviynt-senior-sales-engineer-seattle?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Videographer",
+        "url_original": "https://weworkremotely.com/remote-jobs/apryse-videographer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Payroll Manager - United States and Canada",
+        "url_original": "https://weworkremotely.com/remote-jobs/sonatype-payroll-manager-united-states-and-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Technical Product Manager, P2P Core (100% Remote)",
+        "url_original": "https://weworkremotely.com/remote-jobs/tether-operations-limited-technical-product-manager-p2p-core-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Product Manager, Data Product & Integrations",
+        "url_original": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Finance Analytics Engineer",
+        "url_original": "https://weworkremotely.com/remote-jobs/livekit-senior-finance-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Principal Revenue Enablement Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/salesloft-principal-revenue-enablement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Chargeback Operations Analyst",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-chargeback-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Chargeback Operations Analyst",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-chargeback-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Staff Site Reliability Engineer",
+        "url_original": "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Registered Nurse (Alerts)",
+        "url_original": "https://weworkremotely.com/remote-jobs/cadence-health-registered-nurse-alerts?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Staff Product Manager - Agentic Activation",
+        "url_original": "https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Developer Support Engineer, Object Storage",
+        "url_original": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Developer Support Engineer, Object Storage",
+        "url_original": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior HR Partner",
+        "url_original": "https://weworkremotely.com/remote-jobs/twilio-senior-hr-partner?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Financial Manager, Partnerships",
+        "url_original": "https://weworkremotely.com/remote-jobs/twilio-senior-financial-manager-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Manager, Software Engineering (Code Standards)",
+        "url_original": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Machine Learning Manager, Video Ranking",
+        "url_original": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Manager, Software Engineering (Capacity Modeling)",
+        "url_original": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-capacity-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Android Engineer, Android Platform",
+        "url_original": "https://weworkremotely.com/remote-jobs/reddit-senior-android-engineer-android-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior/Principal Backend Software Engineer (Decisioning)",
+        "url_original": "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director, Ecosystem Operations",
+        "url_original": "https://weworkremotely.com/remote-jobs/gitlab-director-ecosystem-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Customer Success Engineer, MEA",
+        "url_original": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Manager, Workforce Planning",
+        "url_original": "https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Enterprise Sales Engineer - Benelux",
+        "url_original": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-benelux?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Data Scientist, Platform",
+        "url_original": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Manager, Bank Accounting and Regulatory Reporting",
+        "url_original": "https://weworkremotely.com/remote-jobs/upstart-senior-manager-bank-accounting-and-regulatory-reporting?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Manager, Workforce Planning",
+        "url_original": "https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Head of First Line Risk",
+        "url_original": "https://weworkremotely.com/remote-jobs/coinbase-head-of-first-line-risk?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Manager, People Technology",
+        "url_original": "https://weworkremotely.com/remote-jobs/upstart-manager-people-technology?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director, Channels - Global Systems Integrators (EMEA)",
+        "url_original": "https://weworkremotely.com/remote-jobs/datadog-director-channels-global-systems-integrators-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Backend Engineer - Databases - Analytics | Canada | Remote",
+        "url_original": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Sales Operations Manager | United States | Remote",
+        "url_original": "https://weworkremotely.com/remote-jobs/grafana-labs-sales-operations-manager-united-states-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Software Engineer - Treasury",
+        "url_original": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Recruiter - Sales",
+        "url_original": "https://weworkremotely.com/remote-jobs/mercury-senior-recruiter-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Sales & Use Tax Lead, Infrastructure",
+        "url_original": "https://weworkremotely.com/remote-jobs/anthropic-sales-use-tax-lead-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Program Engineer, IT Services & Cloud Operations",
+        "url_original": "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Recruiting Coordinator [contract]",
+        "url_original": "https://weworkremotely.com/remote-jobs/anthropic-recruiting-coordinator-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Deal Desk Analyst",
+        "url_original": "https://weworkremotely.com/remote-jobs/keeper-security-deal-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Release Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Release Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Pre-Sales Systems Engineer, Commercial - AL/TN/GA",
+        "url_original": "https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director, Systems (Presales) Engineering Strategics - FSI - UK",
+        "url_original": "https://weworkremotely.com/remote-jobs/everpure-director-systems-presales-engineering-strategics-fsi-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Assistant VIP Relationship Manager - Western Europe",
+        "url_original": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "People Process Optimization Specialist",
+        "url_original": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Partner Development Manager, Link - Payments Partnerships",
+        "url_original": "https://weworkremotely.com/remote-jobs/stripe-partner-development-manager-link-payments-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Staff Product Manager, Privacy",
+        "url_original": "https://weworkremotely.com/remote-jobs/pinterest-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Staff Motion Designer, Design Innovation",
+        "url_original": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Consultant, Cyber Resiliency Advisory",
+        "url_original": "https://weworkremotely.com/remote-jobs/coalfire-senior-consultant-cyber-resiliency-advisory?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Coordinator - Conversion Rate Optimization",
+        "url_original": "https://weworkremotely.com/remote-jobs/hard-rock-digital-coordinator-conversion-rate-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Enterprise Account Executive",
+        "url_original": "https://weworkremotely.com/remote-jobs/zip-enterprise-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Paid Media Specialist",
+        "url_original": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "UK Based Operations Analyst",
+        "url_original": "https://weworkremotely.com/remote-jobs/dispel-uk-based-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director of Business Development (Remote)",
+        "url_original": "https://weworkremotely.com/remote-jobs/m3usa-director-of-business-development-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Bids and Proposals Specialist",
+        "url_original": "https://weworkremotely.com/remote-jobs/sgs-bids-and-proposals-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Project Manager –Transmission & Distribution (Remote)",
+        "url_original": "https://weworkremotely.com/remote-jobs/aecom-project-manager-transmission-distribution-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Security Engineer",
+        "url_original": "https://weworkremotely.com/remote-jobs/veeva-systems-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Marketing Manager - Remote - Full Time",
+        "url_original": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "GRC Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/offchain-labs-grc-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Enterprise Account Manager - Remote US - San Francisco Bay/New York Area",
+        "url_original": "https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Project Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/netrix-global-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "IT Operations & Security Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/valsoft-corporation-it-operations-security-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Backend Software Engineer - AI",
+        "url_original": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Genesys Cloud Architect",
+        "url_original": "https://weworkremotely.com/remote-jobs/miratech-genesys-cloud-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Lead Software Engineer, Clinical",
+        "url_original": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Finance & Operations Solution Lead",
+        "url_original": "https://weworkremotely.com/remote-jobs/hitachi-solutions-finance-operations-solution-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Application Security Engineer",
+        "url_original": "https://weworkremotely.com/remote-jobs/intermedia-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Applied AI Architect, Public Sector (State & Local Government)",
+        "url_original": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Applied AI Architect, Public Sector (GovTech)",
+        "url_original": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director, Technical Program Management",
+        "url_original": "https://weworkremotely.com/remote-jobs/pinterest-director-technical-program-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director of Product Management, Safety",
+        "url_original": "https://weworkremotely.com/remote-jobs/pinterest-director-of-product-management-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Software Engineer (Colombia)",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Software Engineer (Chile)",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Strategic Solutions Engineer, East",
+        "url_original": "https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Associate, Regulatory Reporting & Data Specialist",
+        "url_original": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director of Product Design",
+        "url_original": "https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director of Product Design",
+        "url_original": "https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Director of Sales (EMEA)",
+        "url_original": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-director-of-sales-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Enablement Consultant",
+        "url_original": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "VIP Relationship Manager, Northeast Asia",
+        "url_original": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Software Engineer (Brazil)",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Institution Growth & Business Management Manager",
+        "url_original": "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Software Engineer (Argentina)",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Graphic Designer",
+        "url_original": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Engineering Manager, SSCS: Supply Chain",
+        "url_original": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-sscs-supply-chain?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "ICT Designer, Remote (US)",
+        "url_original": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Frontend Software Engineer, Consumer Engineering",
+        "url_original": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Frontend Engineer, Ads Creative",
+        "url_original": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Frontend Software Engineer, Web Vault",
+        "url_original": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Product Designer, Growth",
+        "url_original": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Director of Design, Search & Feeds",
+        "url_original": "https://weworkremotely.com/remote-jobs/reddit-senior-director-of-design-search-feeds?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Sr. UX Engineer",
+        "url_original": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Product Designer, Docs & Learning",
+        "url_original": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Payments Engineer — Acquiring & Payment Processing",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Payments Engineer — Acquiring & Payment Processing",
+        "url_original": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Principal Software Engineer (Applied AI)",
+        "url_original": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Sr Software Engineer, EPD Ads",
+        "url_original": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Front End Software Engineer, Consumer Engineering",
+        "url_original": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Forward Deployed Engineer",
+        "url_original": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      },
+      {
+        "fonte": "We Work Remotely",
+        "cargo": "Senior Software Engineer (R&D)",
+        "url_original": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+        "url_candidatura": null
+      }
+    ],
+    "compatibilidade_no_recorte": []
+  },
+  "Gupy": {
+    "endpoint": null,
+    "metricas": {
+      "recebidas": 0,
+      "validas": 0,
+      "unicas": 0,
+      "last_query": "2026-12-08T20:27:01.590098+00:00",
+      "last_result": "AGUARDANDO MURAL",
+      "error_message": "Configure um mural empresarial ativo.",
+      "connection_error": false,
+      "consultada": false,
+      "descartadas": 0,
+      "motivos_descarte": {},
+      "compativeis": 0
+    },
+    "comparacao_consolidado": {
+      "metricas_equivalentes": true,
+      "links_equivalentes": true
+    },
+    "links": [],
+    "compatibilidade_no_recorte": []
+  }
+}

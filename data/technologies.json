@@ -1,0 +1,30 @@
+{
+    "tecnologias": [
+        "Cypress",
+        "Playwright",
+        "Selenium",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java",
+        "C#",
+        ".NET",
+        "SQL",
+        "Postman",
+        "REST Assured",
+        "API Testing",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Azure DevOps",
+        "Jenkins",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "GCP",
+        "JMeter",
+        "Appium"
+    ]
+}

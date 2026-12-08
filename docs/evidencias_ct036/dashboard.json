@@ -1,0 +1,3274 @@
+[
+  [
+    {
+      "Fonte": "Remotive",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Global",
+      "Método": "GET JSON",
+      "Status": "INTEGRADA SEM RESULTADOS",
+      "Ativa": true,
+      "Recebidas": 14.0,
+      "Válidas": 0.0,
+      "Após deduplicação": 0.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.514783+00:00",
+      "Erro": null,
+      "Origem": "https://remotive.com/remote-jobs/api"
+    },
+    {
+      "Fonte": "Himalayas",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Global",
+      "Método": "GET JSON",
+      "Status": "INTEGRADA E OPERACIONAL",
+      "Ativa": true,
+      "Recebidas": 20.0,
+      "Válidas": 19.0,
+      "Após deduplicação": 19.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.514783+00:00",
+      "Erro": null,
+      "Origem": "https://himalayas.app/jobs/api"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Global",
+      "Método": "GET JSON",
+      "Status": "INTEGRADA E OPERACIONAL",
+      "Ativa": true,
+      "Recebidas": 100.0,
+      "Válidas": 99.0,
+      "Após deduplicação": 99.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.514783+00:00",
+      "Erro": null,
+      "Origem": "https://remoteok.com/"
+    },
+    {
+      "Fonte": "Jobicy",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Global",
+      "Método": "GET JSON",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://jobicy.com/jobs-rss-feed"
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Global",
+      "Método": "Feed JSON",
+      "Status": "INTEGRADA E OPERACIONAL",
+      "Ativa": true,
+      "Recebidas": 37.0,
+      "Válidas": 37.0,
+      "Após deduplicação": 37.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.515802+00:00",
+      "Erro": null,
+      "Origem": "https://www.workingnomads.com/"
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Global",
+      "Método": "RSS público",
+      "Status": "INTEGRADA E OPERACIONAL",
+      "Ativa": true,
+      "Recebidas": 100.0,
+      "Válidas": 100.0,
+      "Após deduplicação": 100.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.515802+00:00",
+      "Erro": null,
+      "Origem": "https://weworkremotely.com/"
+    },
+    {
+      "Fonte": "Arbeitnow",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Europa",
+      "Método": "GET JSON",
+      "Status": "AGUARDANDO AUTORIZAÇÃO",
+      "Ativa": true,
+      "Recebidas": 0.0,
+      "Válidas": 0.0,
+      "Após deduplicação": 0.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.515802+00:00",
+      "Erro": "Registre a autorização comercial da fonte.",
+      "Origem": "https://www.arbeitnow.com/"
+    },
+    {
+      "Fonte": "Adzuna",
+      "Categoria": "API autenticada",
+      "País": "br",
+      "Região": "Brasil e internacional",
+      "Método": "GET JSON",
+      "Status": "AGUARDANDO CREDENCIAIS",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://developer.adzuna.com/overview"
+    },
+    {
+      "Fonte": "Jooble",
+      "Categoria": "API autenticada",
+      "País": "br",
+      "Região": "Brasil e internacional",
+      "Método": "POST JSON",
+      "Status": "AGUARDANDO CREDENCIAIS",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://help.jooble.org/en/support/solutions/articles/60001448238"
+    },
+    {
+      "Fonte": "FIESC",
+      "Categoria": "Sistema FIESC",
+      "País": "BR",
+      "Região": "Santa Catarina, Brasil",
+      "Método": "HTML de mural público Pandapé",
+      "Status": "INTEGRADA E OPERACIONAL",
+      "Ativa": true,
+      "Recebidas": 20.0,
+      "Válidas": 20.0,
+      "Após deduplicação": 20.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.516369+00:00",
+      "Erro": null,
+      "Origem": "https://www.fiesc.com.br/pt-br/trabalhe-conosco"
+    },
+    {
+      "Fonte": "Gupy",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "GET JSON por empresa",
+      "Status": "AGUARDANDO MURAL",
+      "Ativa": true,
+      "Recebidas": 0.0,
+      "Válidas": 0.0,
+      "Após deduplicação": 0.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.516369+00:00",
+      "Erro": "Configure um mural empresarial ativo.",
+      "Origem": "https://developers.gupy.io/reference/findjobs"
+    },
+    {
+      "Fonte": "Greenhouse",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Job Board JSON",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://docs.greenhouse.io/job-board.html"
+    },
+    {
+      "Fonte": "Lever",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Postings JSON",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://github.com/lever/postings-api"
+    },
+    {
+      "Fonte": "Ashby",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Job Board JSON",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://developers.ashbyhq.com/docs/public-job-posting-api"
+    },
+    {
+      "Fonte": "SmartRecruiters",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Posting API JSON",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://developers.smartrecruiters.com/docs/posting-api"
+    },
+    {
+      "Fonte": "Workable",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Widget JSON publicado",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://help.workable.com/hc/en-us/articles/115012771647-Using-the-Workable-API-to-create-a-careers-page"
+    },
+    {
+      "Fonte": "Recruitee",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Careers JSON publicado",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://recruitee.com/"
+    },
+    {
+      "Fonte": "Personio",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Feed XML publicado",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://support.personio.de/hc/en-us"
+    },
+    {
+      "Fonte": "BambooHR",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "Feed público de carreiras JSON",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://documentation.bamboohr.com/"
+    },
+    {
+      "Fonte": "Teamtailor",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "RSS público por empresa",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://docs.teamtailor.com/"
+    },
+    {
+      "Fonte": "Workday",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Global",
+      "Método": "JSON de carreiras da empresa",
+      "Status": "AGUARDANDO AUTORIZAÇÃO",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://www.workday.com/"
+    },
+    {
+      "Fonte": "LinkedIn",
+      "Categoria": "Portais brasileiros",
+      "País": null,
+      "Região": "Brasil e internacional",
+      "Método": "Abertura manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://www.linkedin.com/jobs/"
+    },
+    {
+      "Fonte": "Indeed",
+      "Categoria": "Portais brasileiros",
+      "País": null,
+      "Região": "Brasil e internacional",
+      "Método": "Abertura manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://br.indeed.com/"
+    },
+    {
+      "Fonte": "Catho",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil e internacional",
+      "Método": "Abertura manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://www.catho.com.br/"
+    },
+    {
+      "Fonte": "InfoJobs",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil e internacional",
+      "Método": "Abertura manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://www.infojobs.com.br/"
+    },
+    {
+      "Fonte": "Vagas.com",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil e internacional",
+      "Método": "Abertura manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://www.vagas.com.br/"
+    },
+    {
+      "Fonte": "BNE",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://bne.com.br"
+    },
+    {
+      "Fonte": "Trabalha Brasil",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://trabalhabrasil.com.br"
+    },
+    {
+      "Fonte": "Empregos.com.br",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://empregos.com.br"
+    },
+    {
+      "Fonte": "SINE / Carteira de Trabalho Digital",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/vagas-de-emprego"
+    },
+    {
+      "Fonte": "Glassdoor",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://glassdoor.com.br"
+    },
+    {
+      "Fonte": "Sólides",
+      "Categoria": "Portais brasileiros",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://solides.jobs"
+    },
+    {
+      "Fonte": "GeekHunter",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://geekhunter.com.br"
+    },
+    {
+      "Fonte": "Programathor",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://programathor.com.br"
+    },
+    {
+      "Fonte": "Coodesh",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://coodesh.com"
+    },
+    {
+      "Fonte": "Trampos.co",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://trampos.co"
+    },
+    {
+      "Fonte": "Remotar",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://remotar.com.br"
+    },
+    {
+      "Fonte": "Revelo",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://revelo.com.br"
+    },
+    {
+      "Fonte": "APInfo",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://apinfo.com"
+    },
+    {
+      "Fonte": "Get on Board",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://getonbrd.com"
+    },
+    {
+      "Fonte": "Torre",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://torre.ai"
+    },
+    {
+      "Fonte": "Wellfound",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://wellfound.com/jobs"
+    },
+    {
+      "Fonte": "Arc.dev",
+      "Categoria": "Tecnologia e desenvolvimento",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://arc.dev/remote-jobs"
+    },
+    {
+      "Fonte": "Robert Half",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://roberthalf.com/br/pt"
+    },
+    {
+      "Fonte": "Randstad",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://randstad.com.br"
+    },
+    {
+      "Fonte": "ManpowerGroup",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://manpowergroup.com.br"
+    },
+    {
+      "Fonte": "Experis",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://experis.com.br"
+    },
+    {
+      "Fonte": "Adecco",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://adecco.com.br"
+    },
+    {
+      "Fonte": "Hays",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://hays.com.br"
+    },
+    {
+      "Fonte": "Michael Page",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://michaelpage.com.br"
+    },
+    {
+      "Fonte": "Page Personnel",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://pagepersonnel.com.br"
+    },
+    {
+      "Fonte": "LHH",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://lhh.com/br/pt"
+    },
+    {
+      "Fonte": "Robert Walters",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://robertwalters.com.br"
+    },
+    {
+      "Fonte": "Korn Ferry",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://kornferry.com"
+    },
+    {
+      "Fonte": "Gi Group",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://br.gigroup.com"
+    },
+    {
+      "Fonte": "Talenses",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://talenses.com"
+    },
+    {
+      "Fonte": "Luandre",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://luandre.com.br"
+    },
+    {
+      "Fonte": "Foursales",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://foursales.com.br"
+    },
+    {
+      "Fonte": "Cia de Talentos",
+      "Categoria": "Consultorias e recrutamento especializado",
+      "País": "BR",
+      "Região": "Brasil",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://ciadetalentos.com.br"
+    },
+    {
+      "Fonte": "Remote.co",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://remote.co/remote-jobs"
+    },
+    {
+      "Fonte": "Jobspresso",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://jobspresso.co"
+    },
+    {
+      "Fonte": "Dynamite Jobs",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://dynamitejobs.com"
+    },
+    {
+      "Fonte": "JustRemote",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://justremote.co"
+    },
+    {
+      "Fonte": "FlexJobs",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://flexjobs.com"
+    },
+    {
+      "Fonte": "Welcome to the Jungle",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://welcometothejungle.com"
+    },
+    {
+      "Fonte": "Hacker News — Who is Hiring",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://news.ycombinator.com/submitted?id=whoishiring"
+    },
+    {
+      "Fonte": "Y Combinator — Work at a Startup",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://ycombinator.com/jobs"
+    },
+    {
+      "Fonte": "Built In",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://builtin.com/jobs"
+    },
+    {
+      "Fonte": "Dice",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://dice.com"
+    },
+    {
+      "Fonte": "ZipRecruiter",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://ziprecruiter.com"
+    },
+    {
+      "Fonte": "CareerBuilder",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://careerbuilder.com"
+    },
+    {
+      "Fonte": "Monster",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://monster.com"
+    },
+    {
+      "Fonte": "The Muse",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://themuse.com/jobs"
+    },
+    {
+      "Fonte": "Findwork",
+      "Categoria": "Trabalho remoto internacional",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Pesquisa manual",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://findwork.dev"
+    },
+    {
+      "Fonte": "Reed",
+      "Categoria": "Trabalho remoto internacional",
+      "País": "GB",
+      "Região": "Europa",
+      "Método": "API Jobseeker JSON",
+      "Status": "AGUARDANDO CREDENCIAIS",
+      "Ativa": true,
+      "Recebidas": 0.0,
+      "Válidas": 0.0,
+      "Após deduplicação": 0.0,
+      "Última consulta (UTC)": "2026-12-07T21:05:54.516369+00:00",
+      "Erro": "REED_API_KEY",
+      "Origem": "https://www.reed.co.uk/developers/jobseeker"
+    },
+    {
+      "Fonte": "SESI/SC — carreiras no Sistema FIESC",
+      "Categoria": "Sistema FIESC",
+      "País": "BR",
+      "Região": "Santa Catarina",
+      "Método": "Página oficial e coleta compartilhada via FIESC",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://fiesc.com.br/pt-br/trabalhe-conosco"
+    },
+    {
+      "Fonte": "SENAI/SC — carreiras no Sistema FIESC",
+      "Categoria": "Sistema FIESC",
+      "País": "BR",
+      "Região": "Santa Catarina",
+      "Método": "Página oficial e coleta compartilhada via FIESC",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://transparencia.sc.senai.br/canais-de-atendimento"
+    },
+    {
+      "Fonte": "IEL Santa Catarina",
+      "Categoria": "Sistema FIESC",
+      "País": "BR",
+      "Região": "Santa Catarina",
+      "Método": "Portal oficial de estágios e carreiras",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://carreiras.iel.org.br/SC"
+    },
+    {
+      "Fonte": "Trabalhe na Indústria",
+      "Categoria": "Sistema FIESC",
+      "País": "BR",
+      "Região": "Santa Catarina",
+      "Método": "Portal institucional com acesso a Emprega Já",
+      "Status": "PESQUISA EXTERNA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://fiesc.com.br/pt-br/trabalhe-na-industria"
+    },
+    {
+      "Fonte": "Breezy HR",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://breezy.hr"
+    },
+    {
+      "Fonte": "Rippling",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://rippling.com"
+    },
+    {
+      "Fonte": "Oracle Taleo",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://oracle.com/human-capital-management/taleo"
+    },
+    {
+      "Fonte": "SAP SuccessFactors",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://sap.com/products/hcm.html"
+    },
+    {
+      "Fonte": "iCIMS",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://icims.com"
+    },
+    {
+      "Fonte": "ADP Recruiting",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://adp.com"
+    },
+    {
+      "Fonte": "UKG",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://ukg.com"
+    },
+    {
+      "Fonte": "Dayforce",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://dayforce.com"
+    },
+    {
+      "Fonte": "Jobvite",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://jobvite.com"
+    },
+    {
+      "Fonte": "Avature",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://avature.net"
+    },
+    {
+      "Fonte": "Eightfold",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://eightfold.ai"
+    },
+    {
+      "Fonte": "Phenom",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://phenom.com"
+    },
+    {
+      "Fonte": "BrassRing",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://brassring.com"
+    },
+    {
+      "Fonte": "JazzHR",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://jazzhr.com"
+    },
+    {
+      "Fonte": "Freshteam",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://freshworks.com/hrms"
+    },
+    {
+      "Fonte": "Zoho Recruit",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://zoho.com/recruit"
+    },
+    {
+      "Fonte": "PageUp",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://pageuppeople.com"
+    },
+    {
+      "Fonte": "Comeet",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://comeet.com"
+    },
+    {
+      "Fonte": "Pinpoint",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "JSON público por empresa",
+      "Status": "DESATIVADA",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://pinpointhq.com"
+    },
+    {
+      "Fonte": "JOIN",
+      "Categoria": "ATS",
+      "País": null,
+      "Região": "Internacional",
+      "Método": "Quadro por empresa a verificar",
+      "Status": "CADASTRADA SEM CONECTOR",
+      "Ativa": false,
+      "Recebidas": null,
+      "Válidas": null,
+      "Após deduplicação": null,
+      "Última consulta (UTC)": null,
+      "Erro": null,
+      "Origem": "https://join.com"
+    }
+  ],
+  [
+    {
+      "Fonte": "Remotive",
+      "Data (UTC)": "2026-12-07T21:05:54.514783+00:00",
+      "Resultado": "OK",
+      "Recebidas": 14,
+      "Válidas": 0,
+      "Deduplicadas": 0,
+      "Erro": null
+    }
+  ],
+  [
+    {
+      "Fonte": "Remotive",
+      "Resultado": "OK",
+      "Consultada": true,
+      "Recebidas": 14.0,
+      "Válidas": 0.0,
+      "Descartadas": 14.0,
+      "Após deduplicação": 0.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "",
+      "Motivos de descarte": "Sem termos de QA no conector (14)"
+    },
+    {
+      "Fonte": "Himalayas",
+      "Resultado": "OK",
+      "Consultada": true,
+      "Recebidas": 20.0,
+      "Válidas": 19.0,
+      "Descartadas": 1.0,
+      "Após deduplicação": 19.0,
+      "Compatíveis (≥ 60%)": 4.0,
+      "Fora do escopo": "Cargo fora do perfil (14)",
+      "Motivos de descarte": "Sem termos de QA no conector (1)"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Resultado": "OK",
+      "Consultada": true,
+      "Recebidas": 100.0,
+      "Válidas": 99.0,
+      "Descartadas": 1.0,
+      "Após deduplicação": 99.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "Cargo fora do perfil (98), Residência elegível não confirmada pela fonte (1)",
+      "Motivos de descarte": "Título ausente (1)"
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Resultado": "OK",
+      "Consultada": true,
+      "Recebidas": 37.0,
+      "Válidas": 37.0,
+      "Descartadas": 0.0,
+      "Após deduplicação": 37.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "Cargo fora do perfil (36), Residência elegível não confirmada pela fonte (1)",
+      "Motivos de descarte": ""
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Resultado": "OK",
+      "Consultada": true,
+      "Recebidas": 100.0,
+      "Válidas": 100.0,
+      "Descartadas": 0.0,
+      "Após deduplicação": 100.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "Cargo fora do perfil (100)",
+      "Motivos de descarte": ""
+    },
+    {
+      "Fonte": "Arbeitnow",
+      "Resultado": "AGUARDANDO AUTORIZAÇÃO",
+      "Consultada": false,
+      "Recebidas": 0.0,
+      "Válidas": 0.0,
+      "Descartadas": 0.0,
+      "Após deduplicação": 0.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "",
+      "Motivos de descarte": ""
+    },
+    {
+      "Fonte": "FIESC",
+      "Resultado": "OK",
+      "Consultada": true,
+      "Recebidas": 20.0,
+      "Válidas": 20.0,
+      "Descartadas": 0.0,
+      "Após deduplicação": 20.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "Cargo fora do perfil (20)",
+      "Motivos de descarte": ""
+    },
+    {
+      "Fonte": "Reed",
+      "Resultado": "AGUARDANDO CREDENCIAIS",
+      "Consultada": false,
+      "Recebidas": 0.0,
+      "Válidas": 0.0,
+      "Descartadas": 0.0,
+      "Após deduplicação": 0.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "",
+      "Motivos de descarte": ""
+    },
+    {
+      "Fonte": "Gupy",
+      "Resultado": "AGUARDANDO MURAL",
+      "Consultada": false,
+      "Recebidas": 0.0,
+      "Válidas": 0.0,
+      "Descartadas": 0.0,
+      "Após deduplicação": 0.0,
+      "Compatíveis (≥ 60%)": 0.0,
+      "Fora do escopo": "",
+      "Motivos de descarte": ""
+    },
+    {
+      "Fonte": "Manual",
+      "Resultado": "NÃO UTILIZADA",
+      "Consultada": null,
+      "Recebidas": null,
+      "Válidas": null,
+      "Descartadas": null,
+      "Após deduplicação": null,
+      "Compatíveis (≥ 60%)": null,
+      "Fora do escopo": "",
+      "Motivos de descarte": ""
+    }
+  ],
+  [
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03211/2026- Especialista de Ensino - Educação Inclusiva",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4008847",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "Gestor Administrativo de Farmácia e Alimentação - 03241/2026",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4007476",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "Bolsista de Iniciação Científica e Desenvolvimento Tecnológico e Industrial - UFSC",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4006566",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03238/2026 - Especialista de Ensino I - Mensalista - Docência em Elétrica/Automação/Mecânica",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4006449",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03237/2026 - Massoterapeuta",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4006164",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03234/2026 - Especialista de Ensino - Horista - Educação Inclusiva",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4005592",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03235/2026 - Especialista de Ensino I - Horista - Docência em Alimentos",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4005999",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03225/2026 - Especialista de Ensino II - Horista - Docência em Desenvolvimento de Sistemas",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4001213",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03220/2026 - Especialista de Ensino II - Horista - Docência em Tecelagem Plana",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4000657",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "Auxiliar de Cozinha - 00145/2026",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/2906138",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "Auxiliar de Cozinha - 00144/2026",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/2906136",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "Auxiliar de Cozinha - 00143/2026",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/2906132",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03230/2026 - Professor de Educação Básica II - Ensino Médio - Geografia",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4002414",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03226/2026 - Agente de Mercado Pessoa Física - Júnior",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4001058",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03223/2026 - Professor de Educação Básica II - Ensino Médio - Física",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4001174",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03222/2026 - Especialista de Ensino II - Horista - Docência em Robótica",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4001012",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03221/2026 - Professor de Educação Básica II - Ensino Médio - Matemática",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/4000812",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03216/2026 - Auxiliar de Educação Inclusiva",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/3999283",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03215/2026 - Especialista de Ensino II - Mensalista - Docência na area de Automação/Eletrônica",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/3998750",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "FIESC",
+      "Cargo": "03218/2026 - Professor de Educação Básica II - Ensino Médio - Filosofia",
+      "URL original": "https://fiesc.pandape.infojobs.com.br/Detail/3999050",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Senior QA Automation Engineer (Playwright)",
+      "URL original": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "ANALISTA DE TESTE PL",
+      "URL original": "https://himalayas.app/companies/seja-globalweb/jobs/analista-de-teste-pl?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Analista de QA Sênior | Automação e IA",
+      "URL original": "https://himalayas.app/companies/aevium/jobs/analista-de-qa-senior-automacao-e-ia?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Always Hiring at REW Technology",
+      "URL original": "https://himalayas.app/companies/rew-technology/jobs/always-hiring-at-rew-technology?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "PESSOA ENGENHEIRA DE TESTES AUTOMATIZADOS - (REMOTO)",
+      "URL original": "https://himalayas.app/companies/pitang/jobs/pessoa-engenheira-de-testes-automatizados-remoto?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Analista de QA Pleno- Home Office",
+      "URL original": "https://himalayas.app/companies/atlas-technologies/jobs/analista-de-qa-pleno-home-office?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "SENIOR QA AUTOMATION ENGINEER | MOBILE",
+      "URL original": "https://himalayas.app/companies/fusion-consultoria/jobs/senior-qa-automation-engineer-mobile?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Analista de Testes Sênior",
+      "URL original": "https://himalayas.app/companies/beltis-tecnologia/jobs/analista-de-testes-senior?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Analista de Teste",
+      "URL original": "https://himalayas.app/companies/dxc-technology/jobs/analista-de-teste?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "QA Automação Pleno - Segmento Financeiro",
+      "URL original": "https://himalayas.app/companies/db-crescer-com-proposito/jobs/qa-automacao-pleno-segmento-financeiro?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Automatização de Testes Sênior",
+      "URL original": "https://himalayas.app/companies/ntconsult/jobs/automatizacao-de-testes-senior?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Analista de Testes / Q.A (Java / Typescript)",
+      "URL original": "https://himalayas.app/companies/desenvolve-tecnologia-treinamento-e-gestao-por-resultado-pa/jobs/analista-de-testes-q-a-java-typescript?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Desenvolvedor Squad Agile Testers (Pleno)",
+      "URL original": "https://himalayas.app/companies/epiuse-com/jobs/desenvolvedor-squad-agile-testers-pleno?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "Automatização de Testes Pleno (Vaga Afirmativa para Mulheres)",
+      "URL original": "https://himalayas.app/companies/ntconsult/jobs/automatizacao-de-testes-pleno-vaga-afirmativa-para-mulheres?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "QA Automation Engineer",
+      "URL original": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "215 - QA Automatizador Sênior (Ruby)",
+      "URL original": "https://himalayas.app/companies/develcode-informatica-ltda/jobs/215-qa-automatizador-senior-ruby?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "QA SAP Pleno/Sênior (Remoto)",
+      "URL original": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/qa-sap-pleno-senior-remoto?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "QA Junior/Pleno/Senior",
+      "URL original": "https://himalayas.app/companies/cadmus-com/jobs/qa-junior-pleno-senior?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Himalayas",
+      "Cargo": "QA Automação Cypress/Playwright Sênior | [Remoto]",
+      "URL original": "https://himalayas.app/companies/outsera/jobs/qa-automacao-cypress-playwright-senior-remoto?utm_source=api",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Security Engineer AI and Cloud",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Software Engineer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Quality Assurance Engineer (Enterprise Solutions)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Sr. Product Designer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Client Success Manager, Partnerships",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Data Scientist, Equity Research",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff DevOps Engineer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Account Director",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Implementation Engineer - Contract",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Associate Attorney",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Billing Specialist",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Full-Cycle Marketing Recruiter (Agency | Remote)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Director - Product Management",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff Software Engineer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "VP of Business Development and Admissions",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Director, Credit Service Operations",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Specifications Writer - EV Construction (Anticipated Opening)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Manager / Senior Manager - Advisory Services - Government Pricing",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Solutions Architect, Onchain Compliance - EMEA",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff Accountant",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Country Manager, Brazil",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Regional Vice President, Spanish-Speaking Latin America",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior GTM Recruiter, APJ",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Mainframe Systems Programmer - IMS Physical",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Staff Technical Program Manager, Observability",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff Software Engineer, Developer Success",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Developer Relations",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Manager, Growth Marketing Strategy & Analytics",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "QA Lead, AI Quality Engineering",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Director, Strategy & Operations",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Technology Operations Specialist",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Product Manager",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Technical Project Manager (Agile Delivery)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Forward Deployed Engineer (Brisbane)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "SaaS Onboarding Coordinator, North America",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "LATAM - Jr Solutions Developer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Amazon PPC & Brand Manager",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Back-End Java Engineer (CX domain)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Site Reliability Engineer (AWS & GCP)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Managed Enterprise Account Executive - US (Remote)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Manager, Solution Engineering (Acquisition)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Head of Solutions Architecture - APJ",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Threat Intelligence Analyst, Asset Tracer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Talent Operations",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Commercial Counsel",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Principal Product Manager - ClickStack",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Account Executive - Brazil - Mid Market",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Account Executive, Expansion Brazil",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Threat Intelligence Analyst, All Source",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Account Executive, China",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Solutions Architect",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Regional Sales Director, Growth (Germany)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Strategic Account Executive, Financial Services - US West",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Head of Global Campaigns",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Recruiter, Revenue & Growth",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Collaborative Physician Mississippi",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Membership Content Producer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Staff Engineer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Technical Product Manager",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Product Designer - Remote",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Growth Marketing Director",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Client Development Manager",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Technical Account Manager - Travel Supply",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-travel-supply-hopper-1138562",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-travel-supply-hopper-1138562"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Junior Performance Marketer (Remote - Ukraine)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Device Fingerprint - Researcher",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Public Sector Account Executive",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Enterprise Account Executive",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Commercial Account Executive",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-socket-1138554",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-socket-1138554"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Business Development Representative",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Cloud Alliances Director",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Strategic Account Executive - ANZ",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Staff Engineer, Mobile",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Engineering Manager, Reddit Perspectives",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Data Scientist, Platform",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Sr DevOps Engineer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Enterprise Account Executive II",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Commercial Account Executive, Named - East",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Sr. Manager, Strategic Program and Project Management",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Mango Live - English Language Coach - Contract (Part-time)",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Master Class - Business Consultant - Life Sciences Consulting",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Senior Backend Engineer, Core Engagement",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Infrastructure Engineer",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Technical Consultant Business Central Mid Market",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Technical Consultant S 4HANA Enterprise",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529"
+    },
+    {
+      "Fonte": "Remote OK",
+      "Cargo": "Director, Outbound Operations & Growth Development",
+      "URL original": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+      "Candidatura": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528"
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Manager, Sales Development",
+      "URL original": "https://weworkremotely.com/remote-jobs/socket-manager-sales-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Regional Marketing Communications Manager - APAC",
+      "URL original": "https://weworkremotely.com/remote-jobs/pulse-id-regional-marketing-communications-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "APAC Lead Generation Manager – E-commerce & Digital Platforms",
+      "URL original": "https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Sales Development Representative",
+      "URL original": "https://weworkremotely.com/remote-jobs/valsoft-corporation-sales-development-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "BDR Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/m-files-bdr-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Enablement Consultant",
+      "URL original": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Implementation Lead",
+      "URL original": "https://weworkremotely.com/remote-jobs/ottimate-implementation-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Payment Operations Team Lead",
+      "URL original": "https://weworkremotely.com/remote-jobs/ottimate-payment-operations-team-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Account Executive - Mid Market",
+      "URL original": "https://weworkremotely.com/remote-jobs/lattice-account-executive-mid-market?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "VIP Relationship Manager, Northeast Asia",
+      "URL original": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer (Brazil)",
+      "URL original": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Institution Growth & Business Management Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer (Argentina)",
+      "URL original": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "URL original": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "URL original": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Technical Account Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Director, GTM Finance",
+      "URL original": "https://weworkremotely.com/remote-jobs/launchdarkly-director-gtm-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Director, Sales - Healthcare",
+      "URL original": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior GRC Analyst",
+      "URL original": "https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "GRC Analyst",
+      "URL original": "https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Product Manager, Workload Connectivity",
+      "URL original": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Product Manager, Workload Connectivity",
+      "URL original": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Sales Executive II, Strategic",
+      "URL original": "https://weworkremotely.com/remote-jobs/instacart-sales-executive-ii-strategic?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Sales Engineer",
+      "URL original": "https://weworkremotely.com/remote-jobs/instacart-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Manager, Machine Learning Engineering, Checkout",
+      "URL original": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Enterprise Core Account Executive - Public Sector (Arizona)",
+      "URL original": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-account-executive-public-sector-arizona?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Machine Learning Engineer",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Manager, Machine Learning Engineering, Checkout",
+      "URL original": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Customer Success Account Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Engineer, Security Automation",
+      "URL original": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Graphic Designer",
+      "URL original": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Regional AI Business Lead (Central)",
+      "URL original": "https://weworkremotely.com/remote-jobs/everpure-regional-ai-business-lead-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Machine Learning Engineer",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Linux Engineer, Privileged Access",
+      "URL original": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Analytics Engineer",
+      "URL original": "https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Principal Specialist Sales Engineer, Data Security - Federal / Fed Civ",
+      "URL original": "https://weworkremotely.com/remote-jobs/zscaler-principal-specialist-sales-engineer-data-security-federal-fed-civ?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Program Acquisition Executive, SLED",
+      "URL original": "https://weworkremotely.com/remote-jobs/everpure-program-acquisition-executive-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Regional Sales Director, Enterprise Acquisition | West | Remote",
+      "URL original": "https://weworkremotely.com/remote-jobs/grafana-labs-regional-sales-director-enterprise-acquisition-west-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer - Cards",
+      "URL original": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer - AI Experiences",
+      "URL original": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Engineering Manager, SSCS: Supply Chain",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-sscs-supply-chain?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Creative Producer",
+      "URL original": "https://weworkremotely.com/remote-jobs/pendo-creative-producer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Engineering Manager, Dedicated Integrations",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Communications Director, North America",
+      "URL original": "https://weworkremotely.com/remote-jobs/celonis-communications-director-north-america?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer, Identity",
+      "URL original": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior+ Software Engineer, Legal Tech",
+      "URL original": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer, Home Lending",
+      "URL original": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Security Technology Deployment Specialist",
+      "URL original": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Partner Solutions Engineer, Ecosystem",
+      "URL original": "https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Risk & Monitoring Analyst III",
+      "URL original": "https://weworkremotely.com/remote-jobs/coinbase-risk-monitoring-analyst-iii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Staff Machine Learning Engineer, Homefeed & Search Quality",
+      "URL original": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed-search-quality?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Risk & Monitoring Analyst III",
+      "URL original": "https://weworkremotely.com/remote-jobs/coinbase-risk-monitoring-analyst-iii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Staff Machine Learning Engineer, Homefeed",
+      "URL original": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Customer Success Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/valsoft-corporation-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "ICT Designer, Remote (US)",
+      "URL original": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Revenues and Benefits Trainee - 3 months",
+      "URL original": "https://weworkremotely.com/remote-jobs/necsws-revenues-and-benefits-trainee-3-months?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Finance BI Analyst",
+      "URL original": "https://weworkremotely.com/remote-jobs/clipboard-senior-finance-bi-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Deployment Lead",
+      "URL original": "https://weworkremotely.com/remote-jobs/nielseniq-deployment-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior UI/UX Designer",
+      "URL original": "https://weworkremotely.com/remote-jobs/intermedia-senior-ui-ux-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Project Manager - AI Launch Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/intermedia-project-manager-ai-launch-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Engineering Manager, Architecture Engineering: Async",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Enablement Operations Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Partner Development Manager, Ecosystem Partnerships",
+      "URL original": "https://weworkremotely.com/remote-jobs/stripe-partner-development-manager-ecosystem-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Support Account Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/ping-identity-support-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Risk Strategist",
+      "URL original": "https://weworkremotely.com/remote-jobs/mercury-senior-risk-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Frontend Software Engineer, Consumer Engineering",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Frontend Engineer, Ads Creative",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Product Manager, Payments",
+      "URL original": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Frontend Software Engineer, Web Vault",
+      "URL original": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Accounting Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/twilio-senior-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Customer Onboarding Consultant",
+      "URL original": "https://weworkremotely.com/remote-jobs/govworx-customer-onboarding-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Brand Manager, Social Commerce : Remote - Australia",
+      "URL original": "https://weworkremotely.com/remote-jobs/rocketams-brand-manager-social-commerce-remote-australia?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Product Designer, Growth",
+      "URL original": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Director of Design, Search & Feeds",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-senior-director-of-design-search-feeds?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Recruiter - Compliance",
+      "URL original": "https://weworkremotely.com/remote-jobs/mercury-senior-recruiter-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Recruiter - Technical",
+      "URL original": "https://weworkremotely.com/remote-jobs/mercury-senior-recruiter-technical?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Engagement Services Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/samsara-engagement-services-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Director of Success Architects",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-director-of-success-architects?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Fund Accountant",
+      "URL original": "https://weworkremotely.com/remote-jobs/finstrat-management-fund-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Fund Accounting Manager",
+      "URL original": "https://weworkremotely.com/remote-jobs/finstrat-management-fund-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "IT Systems & Security Administrator",
+      "URL original": "https://weworkremotely.com/remote-jobs/zact-inc-it-systems-security-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Sr. UX Engineer",
+      "URL original": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Product Designer, Docs & Learning",
+      "URL original": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Product Designer, Docs & Learning",
+      "URL original": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Enablement Consultant",
+      "URL original": "https://weworkremotely.com/remote-jobs/samsara-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Director, Product Design",
+      "URL original": "https://weworkremotely.com/remote-jobs/samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Payments Engineer — Acquiring & Payment Processing",
+      "URL original": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Payments Engineer — Acquiring & Payment Processing",
+      "URL original": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior ICT Designer, Remote (US)",
+      "URL original": "https://weworkremotely.com/remote-jobs/aecom-senior-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Product Design Manager - Business Banking & Investments",
+      "URL original": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Principal Software Engineer (Applied AI)",
+      "URL original": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Sr Software Engineer, EPD Ads",
+      "URL original": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "BackendEngineer, Source Code: Repository Services (Ruby)",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "URL original": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Front End Software Engineer, Consumer Engineering",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Forward Deployed Engineer",
+      "URL original": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Engineering Manager, Ad Formats Foundation",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ad-formats-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Backend Engineer, Compliance Engineering",
+      "URL original": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Web Designer: AI-Native (Mid or Senior)",
+      "URL original": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "We Work Remotely",
+      "Cargo": "Senior Software Engineer (R&D)",
+      "URL original": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Blockchain Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2068767/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Personalized Internet Assessor - German",
+      "URL original": "https://www.workingnomads.com/job/go/2065530/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Personalized Internet Assessor - Spanish Speaker in US",
+      "URL original": "https://www.workingnomads.com/job/go/2065529/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Back-end Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2054343/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Business Development Representative (German Speaker)",
+      "URL original": "https://www.workingnomads.com/job/go/2053690/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Analytics Engineer / BI Developer (dbt, SQL & Power BI)",
+      "URL original": "https://www.workingnomads.com/job/go/2049641/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Looking For Online ESL Teachers - Remote- Joining Rewards of up to USD $100",
+      "URL original": "https://www.workingnomads.com/job/go/2043539/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Case Manager (Philippines)",
+      "URL original": "https://www.workingnomads.com/job/go/2043006/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Content Reviewer - United States",
+      "URL original": "https://www.workingnomads.com/job/go/2034803/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Quality Assurance Rater - Spanish speakers in Spain",
+      "URL original": "https://www.workingnomads.com/job/go/2033949/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Quality Assurance Rater - German speakers in Germany",
+      "URL original": "https://www.workingnomads.com/job/go/2033922/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Quality Assurance Rater - French speakers in France",
+      "URL original": "https://www.workingnomads.com/job/go/2033903/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Data Engineer",
+      "URL original": "https://www.workingnomads.com/job/go/2032572/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Video Creator (100% remote)",
+      "URL original": "https://www.workingnomads.com/job/go/2027058/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "QA Testers Wanted to Jump on an AI Assistant project",
+      "URL original": "https://www.workingnomads.com/job/go/2019516/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior React Full-stack Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2016531/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior UI & UX Designer",
+      "URL original": "https://www.workingnomads.com/job/go/2014034/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Remote Customer Service Representative - Independent Contractor",
+      "URL original": "https://www.workingnomads.com/job/go/2012619/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior .NET Full-stack Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2011124/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior SecOps Engineer",
+      "URL original": "https://www.workingnomads.com/job/go/2007977/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior AI Engineer (Backend-Focused)",
+      "URL original": "https://www.workingnomads.com/job/go/2007975/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Fullstack Developer (React.js / Node.js)",
+      "URL original": "https://www.workingnomads.com/job/go/2007974/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior DevOps Engineer (Azure)",
+      "URL original": "https://www.workingnomads.com/job/go/2007972/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior DevOps Engineer (GCP)",
+      "URL original": "https://www.workingnomads.com/job/go/2007970/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Data Engineer (Azure)",
+      "URL original": "https://www.workingnomads.com/job/go/2007968/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Data Engineer (Python)",
+      "URL original": "https://www.workingnomads.com/job/go/2007966/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior MS Power BI Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2007948/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Data Scientist (Python)",
+      "URL original": "https://www.workingnomads.com/job/go/2007934/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior ML Engineer (Python)",
+      "URL original": "https://www.workingnomads.com/job/go/2007932/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Microsoft Dynamics 365 Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2007930/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior QA Automation Engineer",
+      "URL original": "https://www.workingnomads.com/job/go/2007928/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Salesforce Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2007926/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior SAP S/4HANA Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2007924/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Senior Business Central Developer",
+      "URL original": "https://www.workingnomads.com/job/go/2007922/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Data Analyst (No Experience Required) - Japanese and English",
+      "URL original": "https://www.workingnomads.com/job/go/2007849/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "Data Analyst (No Experience Required)",
+      "URL original": "https://www.workingnomads.com/job/go/2007847/",
+      "Candidatura": null
+    },
+    {
+      "Fonte": "Working Nomads",
+      "Cargo": "New Business Manager",
+      "URL original": "https://www.workingnomads.com/job/go/2007538/",
+      "Candidatura": null
+    }
+  ]
+]

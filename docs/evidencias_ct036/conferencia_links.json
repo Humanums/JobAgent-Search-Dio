@@ -1,0 +1,37 @@
+[
+  {
+    "fonte": "Himalayas",
+    "url_original": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api",
+    "http": 403,
+    "destino_final": "https://himalayas.app/companies/vigil/jobs/senior-qa-automation-engineer-playwright?utm_source=api"
+  },
+  {
+    "fonte": "Himalayas",
+    "url_original": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api",
+    "http": 403,
+    "destino_final": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-1742673287?utm_source=api"
+  },
+  {
+    "fonte": "Remote OK",
+    "url_original": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+    "erro": "TooManyRedirects"
+  },
+  {
+    "fonte": "Working Nomads",
+    "url_original": "https://www.workingnomads.com/job/go/2007928/",
+    "http": 200,
+    "destino_final": "https://talent.proxify.io/apply?utm_source=workingnomads&utm_medium=job_posting&utm_campaign=senior_qa_automation",
+    "titulo_pagina": "Proxify",
+    "indicadores": []
+  },
+  {
+    "fonte": "FIESC",
+    "url_original": "https://fiesc.pandape.infojobs.com.br/Detail/4006566",
+    "http": 200,
+    "destino_final": "https://fiesc.pandape.infojobs.com.br/Detail/4006566",
+    "titulo_pagina": "Bolsista de Iniciação Científica e Desenvolvimento Tecnológico e Industrial - UFSC",
+    "indicadores": [
+      "Brasil"
+    ]
+  }
+]
